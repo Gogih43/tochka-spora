@@ -46,3 +46,22 @@ form?.addEventListener("submit", (event) => {
 
   window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
+
+// Кнопка «Наверх»: появляется после прокрутки страницы.
+const scrollTopButton = document.createElement("button");
+scrollTopButton.className = "scroll-top";
+scrollTopButton.type = "button";
+scrollTopButton.setAttribute("aria-label", "Вернуться наверх");
+scrollTopButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+document.body.appendChild(scrollTopButton);
+
+const updateScrollTopButton = () => {
+  scrollTopButton.classList.toggle("visible", window.scrollY > 320);
+};
+
+window.addEventListener("scroll", updateScrollTopButton, { passive: true });
+updateScrollTopButton();
+
+scrollTopButton.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
