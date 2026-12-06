@@ -6,6 +6,9 @@
   <meta name="description" content="Точка спора — помощь в разрешении потребительских споров и защита поставщиков в государственных закупках.">
   <meta name="theme-color" content="#123f78">
   <title>Точка спора — от проблемы к решению</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,52 +20,144 @@
       </a>
       <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="Основная навигация">
-        <a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="#about">О проекте</a><a href="#contacts">Контакты</a><a class="nav-cta" href="#request">Оставить обращение</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Как работаем</a>
+        <a href="#about">О проекте</a>
+        <a href="#contacts">Контакты</a>
+        <a class="nav-cta" href="#request">Оставить обращение</a>
       </nav>
     </div>
   </header>
+
   <main id="top">
-    <section class="hero"><div class="hero-glow"></div><div class="container hero-grid">
-      <div class="hero-copy"><div class="eyebrow"><span></span> ЮРИДИЧЕСКАЯ ПОМОЩЬ В СПОРАХ</div>
-        <h1>Когда возник спор,<br><em>важно знать,</em><br>что делать дальше.</h1>
-        <p class="hero-lead">Помогаем разобраться в ситуации, оценить правовые возможности и выстроить путь к решению — от переговоров и претензии до защиты интересов в суде.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#request">Обсудить ситуацию <span>↗</span></a><a class="text-link" href="#services">Посмотреть направления <span>↓</span></a></div>
-        <div class="hero-note"><span class="note-icon">✓</span> Сначала разбираемся в ситуации — затем предлагаем действия</div>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> ЮРИДИЧЕСКАЯ ПОМОЩЬ В СПОРАХ</div>
+          <h1>Когда возник спор,<br><em>важно знать,</em><br>что делать дальше.</h1>
+          <p class="hero-lead">Помогаем разобраться в ситуации, оценить правовые возможности и выстроить путь к решению — от переговоров и претензии до защиты интересов в суде.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#request">Обсудить ситуацию <span>↗</span></a>
+            <a class="text-link" href="#services">Посмотреть направления <span>↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon">✓</span> Сначала разбираемся в ситуации — затем предлагаем действия</div>
+        </div>
+        <div class="hero-visual" aria-label="Иллюстрация диалога и поиска решения">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="visual-card card-back"><span class="mini-dot"></span><span class="line long"></span><span class="line medium"></span><span class="line short"></span></div>
+          <div class="visual-card card-front">
+            <div class="dialog-icon"><span></span><i></i></div>
+            <div class="visual-label">ТОЧКА СПОРА</div>
+            <div class="visual-title">Найти решение<br>можно по шагам</div>
+            <div class="visual-progress"><span></span><span></span><span></span></div>
+            <div class="visual-caption">АНАЛИЗ · ПОЗИЦИЯ · ДЕЙСТВИЯ</div>
+          </div>
+          <div class="floating-tag tag-top">Правовая оценка</div>
+          <div class="floating-tag tag-bottom">Путь к решению <b>↗</b></div>
+          <div class="visual-cross">+</div>
+        </div>
       </div>
-      <div class="hero-visual" aria-label="Иллюстрация диалога и поиска решения"><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-card card-back"><span class="mini-dot"></span><span class="line long"></span><span class="line medium"></span><span class="line short"></span></div>
-        <div class="visual-card card-front"><div class="dialog-icon"><span></span><i></i></div><div class="visual-label">ТОЧКА СПОРА</div><div class="visual-title">Найти решение<br>можно по шагам</div><div class="visual-progress"><span></span><span></span><span></span></div><div class="visual-caption">АНАЛИЗ · ПОЗИЦИЯ · ДЕЙСТВИЯ</div></div>
-        <div class="floating-tag tag-top">Правовая оценка</div><div class="floating-tag tag-bottom">Путь к решению <b>↗</b></div><div class="visual-cross">+</div>
+      <div class="container hero-bottom"><span>ПОНЯТНО</span><b>·</b><span>ПОСЛЕДОВАТЕЛЬНО</span><b>·</b><span>ПО СУЩЕСТВУ</span></div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span></span> ЧЕМ МОЖЕМ ПОМОЧЬ</div><h2>Два направления.<br><em>Одна задача — защитить ваши интересы.</em></h2></div>
+          <p>Каждый спор начинается с конкретной проблемы. Наша задача — определить правовые инструменты и помочь использовать их грамотно.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card consumer">
+            <div class="service-top"><span class="service-number">01 / ДЛЯ ГРАЖДАН</span><span class="service-symbol">↗</span></div>
+            <div class="service-icon">⌂</div>
+            <h3>Защита прав<br>потребителей</h3>
+            <p>Если продавец или исполнитель нарушил ваши права, поможем определить требования и подготовить правовую позицию.</p>
+            <ul>
+              <li>Некачественные товары и услуги</li>
+              <li>Нарушение сроков и отказ от возврата денег</li>
+              <li>Претензии, переговоры и обращения</li>
+              <li>Подготовка документов для суда</li>
+            </ul>
+            <a href="#request" class="card-link">Описать свою ситуацию <span>→</span></a>
+          </article>
+          <article class="service-card procurement">
+            <div class="service-top"><span class="service-number">02 / ДЛЯ ПОСТАВЩИКОВ</span><span class="service-symbol">↗</span></div>
+            <div class="service-icon">§</div>
+            <h3>Защита поставщиков<br>в закупках</h3>
+            <p>Помогаем поставщикам и подрядчикам защищать интересы при спорных действиях заказчиков.</p>
+            <ul>
+              <li>Незаконное одностороннее расторжение</li>
+              <li>Риск включения в РНП</li>
+              <li>Обжалование действий заказчика</li>
+              <li>Подготовка возражений и документов</li>
+            </ul>
+            <a href="#request" class="card-link">Обсудить закупочный спор <span>→</span></a>
+          </article>
+        </div>
       </div>
-    </div><div class="container hero-bottom"><span>ПОНЯТНО</span><b>·</b><span>ПОСЛЕДОВАТЕЛЬНО</span><b>·</b><span>ПО СУЩЕСТВУ</span></div></section>
+    </section>
 
-    <section class="section services" id="services"><div class="container"><div class="section-heading">
-      <div><div class="eyebrow"><span></span> ЧЕМ МОЖЕМ ПОМОЧЬ</div><h2>Два направления.<br><em>Одна задача — защитить ваши интересы.</em></h2></div>
-      <p>Каждый спор начинается с конкретной проблемы. Наша задача — определить правовые инструменты и помочь использовать их грамотно.</p>
-    </div><div class="service-grid">
-      <article class="service-card consumer"><div class="service-top"><span class="service-number">01 / ДЛЯ ГРАЖДАН</span><span class="service-symbol">↗</span></div><div class="service-icon">⌂</div><h3>Защита прав<br>потребителей</h3><p>Если продавец или исполнитель нарушил ваши права, поможем определить требования и подготовить правовую позицию.</p><ul><li>Некачественные товары и услуги</li><li>Нарушение сроков и отказ от возврата денег</li><li>Претензии, переговоры и обращения</li><li>Подготовка документов для суда</li></ul><a href="#request" class="card-link">Описать свою ситуацию <span>→</span></a></article>
-      <article class="service-card procurement"><div class="service-top"><span class="service-number">02 / ДЛЯ ПОСТАВЩИКОВ</span><span class="service-symbol">↗</span></div><div class="service-icon">§</div><h3>Защита поставщиков<br>в закупках</h3><p>Помогаем поставщикам и подрядчикам защищать интересы при спорных действиях заказчиков.</p><ul><li>Незаконное одностороннее расторжение</li><li>Риск включения в РНП</li><li>Обжалование действий заказчика</li><li>Подготовка возражений и документов</li></ul><a href="#request" class="card-link">Обсудить закупочный спор <span>→</span></a></article>
-    </div></div></section>
+    <section class="section approach" id="process">
+      <div class="container approach-grid">
+        <div class="approach-intro">
+          <div class="eyebrow"><span></span> ПОНЯТНЫЙ ПОРЯДОК</div>
+          <h2>Не усложнять.<br><em>Действовать по делу.</em></h2>
+          <p>Не обещаем гарантированный результат. Вместо этого оцениваем обстоятельства, объясняем возможные варианты и помогаем выбрать обоснованный путь.</p>
+          <a class="button button-light" href="#request">Начать с обращения <span>↗</span></a>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step-num">01</span><div><h3>Вы рассказываете</h3><p>Кратко описываете проблему и указываете, какие документы есть.</p></div><span class="step-arrow">↘</span></div>
+          <div class="step"><span class="step-num">02</span><div><h3>Разбираем ситуацию</h3><p>Изучаем обстоятельства, документы и применимые нормы права.</p></div><span class="step-arrow">↘</span></div>
+          <div class="step"><span class="step-num">03</span><div><h3>Определяем варианты</h3><p>Объясняем возможные действия, риски и последовательность шагов.</p></div><span class="step-arrow">↘</span></div>
+          <div class="step"><span class="step-num">04</span><div><h3>Помогаем действовать</h3><p>Готовим документы и сопровождаем выбранный способ защиты в согласованном объёме.</p></div><span class="step-arrow">✓</span></div>
+        </div>
+      </div>
+    </section>
 
-    <section class="section approach" id="process"><div class="container approach-grid"><div class="approach-intro"><div class="eyebrow eyebrow-light"><span></span> ПОНЯТНЫЙ ПОРЯДОК</div><h2>Не усложнять.<br><em>Действовать по делу.</em></h2><p>Не обещаем гарантированный результат. Вместо этого оцениваем обстоятельства, объясняем возможные варианты и помогаем выбрать обоснованный путь.</p><a class="button button-light" href="#request">Начать с обращения <span>↗</span></a></div>
-      <div class="steps"><div class="step"><span class="step-num">01</span><div><h3>Вы рассказываете</h3><p>Кратко описываете проблему и указываете, какие документы есть.</p></div><span class="step-arrow">↘</span></div><div class="step"><span class="step-num">02</span><div><h3>Разбираем ситуацию</h3><p>Изучаем обстоятельства, документы и применимые нормы права.</p></div><span class="step-arrow">↘</span></div><div class="step"><span class="step-num">03</span><div><h3>Определяем варианты</h3><p>Объясняем возможные действия, риски и последовательность шагов.</p></div><span class="step-arrow">↘</span></div><div class="step"><span class="step-num">04</span><div><h3>Помогаем действовать</h3><p>Готовим документы и сопровождаем выбранный способ защиты в согласованном объёме.</p></div><span class="step-arrow">✓</span></div></div>
-    </div></section>
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-mark"><div class="big-dialog"><span></span><i></i></div><div class="about-mark-text">ОТ ПРОБЛЕМЫ<br>К РЕШЕНИЮ</div></div>
+        <div class="about-copy">
+          <div class="eyebrow"><span></span> О ПРОЕКТЕ</div>
+          <h2>Юридическая помощь<br><em>без лишней сложности.</em></h2>
+          <p>«Точка спора» — проект юридической помощи для граждан и бизнеса. Мы делаем акцент на понятном объяснении правовой ситуации, практических действиях и досудебном урегулировании там, где оно возможно и целесообразно.</p>
+          <div class="about-points"><div><b>По существу</b><span>Без ненужных обещаний и сложных формулировок.</span></div><div><b>С опорой на документы</b><span>Выводы строятся на фактах и применимых нормах права.</span></div></div>
+        </div>
+      </div>
+    </section>
 
-    <section class="section about" id="about"><div class="container about-grid"><div class="about-mark"><div class="big-dialog"><span></span><i></i></div><div class="about-mark-text">ОТ ПРОБЛЕМЫ<br>К РЕШЕНИЮ</div></div><div class="about-copy"><div class="eyebrow"><span></span> О ПРОЕКТЕ</div><h2>Юридическая помощь<br><em>без лишней сложности.</em></h2><p>«Точка спора» — проект юридической помощи для граждан и бизнеса. Мы делаем акцент на понятном объяснении правовой ситуации, практических действиях и досудебном урегулировании там, где оно возможно и целесообразно.</p><div class="about-points"><div><b>По существу</b><span>Без ненужных обещаний и сложных формулировок.</span></div><div><b>С опорой на документы</b><span>Выводы строятся на фактах и применимых нормах права.</span></div></div></div></div></section>
+    <section class="section request-section" id="request">
+      <div class="container request-grid">
+        <div class="request-copy">
+          <div class="eyebrow eyebrow-light"><span></span> ПЕРВЫЙ ШАГ</div>
+          <h2>Расскажите,<br><em>что произошло.</em></h2>
+          <p>Кратко опишите ситуацию. Мы свяжемся с вами, чтобы уточнить обстоятельства и определить, чем можем помочь.</p>
+          <div class="privacy-note"><span>盾</span><p>Не прикладывайте к форме паспорта, банковские данные и другие документы с избыточными персональными данными. Документы можно будет передать отдельно после согласования способа связи.</p></div>
+        </div>
+        <form class="request-form" id="requestForm">
+          <label>Как к вам обращаться<input name="name" autocomplete="name" required placeholder="Ваше имя"></label>
+          <label>Телефон или мессенджер<input name="contact" autocomplete="tel" required placeholder="+7 или имя в мессенджере"></label>
+          <label>Направление спора<select name="topic" required><option value="">Выберите направление</option><option>Защита прав потребителей</option><option>Спор в сфере закупок</option><option>Другая ситуация</option></select></label>
+          <label>Кратко опишите ситуацию<textarea name="message" rows="4" required placeholder="Что произошло и какой результат вы хотите получить?"></textarea></label>
+          <label class="consent"><input id="personalDataConsent" type="checkbox" required><span>Я даю <a href="consent.html" target="_blank" rel="noopener">отдельное согласие на обработку персональных данных</a> и подтверждаю, что ознакомился(лась) с <a href="privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</span></label>
+          <button class="button button-primary submit-button" type="submit">Подготовить обращение <span>↗</span></button>
+          <p class="form-hint" id="formHint">После нажатия откроется ваше почтовое приложение с подготовленным письмом. Данные не сохраняются на сайте.</p>
+        </form>
+      </div>
+    </section>
 
-    <section class="section request-section" id="request"><div class="container request-grid"><div class="request-copy"><div class="eyebrow eyebrow-light"><span></span> ПЕРВЫЙ ШАГ</div><h2>Расскажите,<br><em>что произошло.</em></h2><p>Кратко опишите ситуацию. Мы свяжемся с вами, чтобы уточнить обстоятельства и определить, чем можем помочь.</p><div class="privacy-note"><span>盾</span><p>Не прикладывайте к форме паспорт, банковские данные и документы с избыточными персональными данными. Документы можно будет передать отдельно после согласования способа связи.</p></div></div>
-      <form class="request-form" id="requestForm">
-        <label>Как к вам обращаться<input name="name" autocomplete="name" required placeholder="Ваше имя"></label>
-        <label>Телефон или мессенджер<input name="contact" autocomplete="tel" required placeholder="+7 или имя в мессенджере"></label>
-        <label>Направление спора<select name="topic" required><option value="">Выберите направление</option><option>Защита прав потребителей</option><option>Спор в сфере закупок</option><option>Другая ситуация</option></select></label>
-        <label>Кратко опишите ситуацию<textarea name="message" rows="4" required placeholder="Что произошло и какой результат вы хотите получить?"></textarea></label>
-        <label class="consent"><input id="personalDataConsent" type="checkbox" required><span>Я даю <a href="consent.html" target="_blank" rel="noopener">отдельное согласие на обработку персональных данных</a> и подтверждаю, что ознакомился(лась) с <a href="privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</span></label>
-        <button class="button button-primary submit-button" type="submit">Подготовить обращение <span>↗</span></button>
-        <p class="form-hint" id="formHint">Откроется почтовое приложение с подготовленным письмом. Отправка произойдёт только после вашего подтверждения в почтовом приложении.</p>
-      </form>
-    </div></section>
     <section class="contacts-strip" id="contacts"><div class="container contacts-inner"><div><span class="contacts-kicker">ЕСТЬ ВОПРОС?</span><h2>Начните с одного сообщения.</h2></div><a href="#request" class="button button-outline">Оставить обращение <span>↗</span></a></div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="#top"><span class="brand-mark"><span></span><i></i></span><span class="brand-name">точка<span>спора</span><small>ОТ ПРОБЛЕМЫ К РЕШЕНИЮ</small></span></a><p>Юридическая помощь<br>в разрешении споров.</p><div class="footer-links"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="privacy.html">Политика обработки данных</a><a href="consent.html">Согласие на обработку данных</a><a href="cookies.html">Политика cookies</a></div></div><div class="container footer-bottom"><span>© 2026 Точка спора</span><span>Информация на сайте не является публичной офертой.</span></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="#top"><span class="brand-mark"><span></span><i></i></span><span class="brand-name">точка<span>спора</span><small>ОТ ПРОБЛЕМЫ К РЕШЕНИЮ</small></span></a>
+      <p>Юридическая помощь<br>в разрешении споров.</p>
+      <div class="footer-links"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="privacy.html">Политика обработки данных</a><a href="consent.html">Согласие на обработку данных</a><a href="cookies.html">Политика cookies</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Точка спора</span><span>Информация на сайте не является публичной офертой.</span></div>
+  </footer>
   <script src="script.js"></script>
-</body></html>
+</body>
+</html>
