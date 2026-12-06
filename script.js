@@ -17,16 +17,24 @@ nav?.querySelectorAll("a").forEach(link => {
 
 const form = document.querySelector("#requestForm");
 const hint = document.querySelector("#formHint");
+const consent = document.querySelector("#personalDataConsent");
 
-// Перед публикацией замените адрес ниже на рабочую почту проекта.
+// Перед публикацией замените значение на рабочий адрес электронной почты.
 const CONTACT_EMAIL = "ВАШ_EMAIL";
 
 form?.addEventListener("submit", (event) => {
   event.preventDefault();
   if (!form.reportValidity()) return;
 
+  if (!consent?.checked) {
+    hint.textContent = "Для подготовки обращения необходимо дать отдельное согласие на обработку персональных данных.";
+    hint.classList.add("form-warning");
+    consent?.focus();
+    return;
+  }
+
   if (CONTACT_EMAIL === "ВАШ_EMAIL") {
-    hint.textContent = "Форма подготовлена, но перед публикацией необходимо указать рабочий адрес электронной почты в файле script.js.";
+    hint.textContent = "Перед публикацией укажите рабочий адрес электронной почты в файле script.js.";
     hint.classList.add("form-warning");
     return;
   }
@@ -41,13 +49,14 @@ form?.addEventListener("submit", (event) => {
     "Описание ситуации:",
     data.get("message"),
     "",
+    "Подтверждение: отправитель отметил отдельное согласие на обработку персональных данных, опубликованное на сайте «Точка спора».",
     "Отправлено через сайт «Точка спора»."
   ].join("\n");
 
   window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
 
-// Кнопка «Наверх»: появляется после прокрутки страницы.
+// Кнопка «Наверх».
 const scrollTopButton = document.createElement("button");
 scrollTopButton.className = "scroll-top";
 scrollTopButton.type = "button";
@@ -58,10 +67,6 @@ document.body.appendChild(scrollTopButton);
 const updateScrollTopButton = () => {
   scrollTopButton.classList.toggle("visible", window.scrollY > 320);
 };
-
 window.addEventListener("scroll", updateScrollTopButton, { passive: true });
 updateScrollTopButton();
-
-scrollTopButton.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
+scrollTopButton.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
