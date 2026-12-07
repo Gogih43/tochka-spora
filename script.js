@@ -19,8 +19,8 @@ const form = document.querySelector("#requestForm");
 const hint = document.querySelector("#formHint");
 const consent = document.querySelector("#personalDataConsent");
 
-// Перед публикацией замените значение на рабочий адрес электронной почты.
-const CONTACT_EMAIL = "ВАШ_EMAIL";
+// Рабочий адрес для обращений с сайта.
+const CONTACT_EMAIL = "tochka.spora@yandex.ru";
 
 form?.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -30,12 +30,6 @@ form?.addEventListener("submit", (event) => {
     hint.textContent = "Для подготовки обращения необходимо дать отдельное согласие на обработку персональных данных.";
     hint.classList.add("form-warning");
     consent?.focus();
-    return;
-  }
-
-  if (CONTACT_EMAIL === "ВАШ_EMAIL") {
-    hint.textContent = "Перед публикацией укажите рабочий адрес электронной почты в файле script.js.";
-    hint.classList.add("form-warning");
     return;
   }
 
