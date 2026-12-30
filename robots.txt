@@ -2,5 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://tochka-spora.ru/sitemap.xml
-
-Sitemap: https://tochka-spora.ru/sitemap.xml
