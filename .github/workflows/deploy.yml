@@ -26,7 +26,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
           port: 21
-          server-dir: /home/a1356648/domains/tochka-spora.ru/public_html/
+          server-dir: ./
           local-dir: ./
           dangerous-clean-slate: false
           exclude: |
