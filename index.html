@@ -3,15 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Точка спора — помощь в разрешении потребительских споров и защита поставщиков в государственных закупках.">
+  <meta name="description" content="Точка спора — юридическая помощь гражданам и поставщикам: потребительские и договорные споры, претензии, взыскание задолженности и защита в закупках.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Точка спора">
+  <meta property="og:title" content="Точка спора — от проблемы к решению">
+  <meta property="og:description" content="Юридическая помощь в потребительских, договорных и закупочных спорах. Анализ ситуации, претензионная работа и подготовка документов.">
   <meta name="theme-color" content="#123f78">
   <title>Точка спора — от проблемы к решению</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#top" aria-label="Точка спора — на главную">
@@ -29,7 +34,7 @@
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="hero">
       <div class="hero-glow"></div>
       <div class="container hero-grid">
@@ -91,6 +96,7 @@
               <li>Риск включения в РНП</li>
               <li>Обжалование действий заказчика</li>
               <li>Подготовка возражений и документов</li>
+              <li>Споры о приёмке и неоплате исполненного контракта</li>
             </ul>
             <a href="#request" class="card-link">Обсудить закупочный спор <span>→</span></a>
           </article>
@@ -121,7 +127,7 @@
         <div class="about-copy">
           <div class="eyebrow"><span></span> О ПРОЕКТЕ</div>
           <h2>Юридическая помощь<br><em>без лишней сложности.</em></h2>
-          <p>«Точка спора» — проект юридической помощи для граждан и бизнеса. Мы делаем акцент на понятном объяснении правовой ситуации, практических действиях и досудебном урегулировании там, где оно возможно и целесообразно.</p>
+          <p>«Точка спора» — независимый юридический проект для граждан и бизнеса. Основной подход — сначала изучить обстоятельства и документы, затем объяснить правовые варианты, риски и последовательность действий. Приоритет — досудебное урегулирование там, где оно возможно и целесообразно; при необходимости готовятся документы для судебной защиты.</p>
           <div class="about-points"><div><b>По существу</b><span>Без ненужных обещаний и сложных формулировок.</span></div><div><b>С опорой на документы</b><span>Выводы строятся на фактах и применимых нормах права.</span></div></div>
         </div>
       </div>
@@ -133,7 +139,7 @@
           <div class="eyebrow eyebrow-light"><span></span> ПЕРВЫЙ ШАГ</div>
           <h2>Расскажите,<br><em>что произошло.</em></h2>
           <p>Кратко опишите ситуацию. Мы свяжемся с вами, чтобы уточнить обстоятельства и определить, чем можем помочь.</p>
-          <div class="privacy-note"><span>盾</span><p>Не прикладывайте к форме паспорта, банковские данные и другие документы с избыточными персональными данными. Документы можно будет передать отдельно после согласования способа связи.</p></div>
+          <div class="privacy-note"><span aria-hidden="true">⌑</span><p>Не прикладывайте к форме паспорта, банковские данные и другие документы с избыточными персональными данными. Документы можно будет передать отдельно после согласования способа связи.</p></div>
         </div>
         <form class="request-form" id="requestForm">
           <label>Как к вам обращаться<input name="name" autocomplete="name" required placeholder="Ваше имя"></label>
@@ -142,7 +148,8 @@
           <label>Кратко опишите ситуацию<textarea name="message" rows="4" required placeholder="Что произошло и какой результат вы хотите получить?"></textarea></label>
           <label class="consent"><input id="personalDataConsent" type="checkbox" required><span>Я даю <a href="consent.html" target="_blank" rel="noopener">отдельное согласие на обработку персональных данных</a> и подтверждаю, что ознакомился(лась) с <a href="privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</span></label>
           <button class="button button-primary submit-button" type="submit">Подготовить обращение <span>↗</span></button>
-          <p class="form-hint" id="formHint">После нажатия откроется ваше почтовое приложение с подготовленным письмом. Данные не сохраняются на сайте.</p>
+          <p class="form-hint" id="formHint">После нажатия откроется почтовое приложение с подготовленным письмом. Проверьте его и нажмите «Отправить». Сайт не сохраняет текст обращения в своей базе.</p>
+          <p class="form-email-link"><a href="mailto:tochka.spora@yandex.ru">Если почтовое приложение не открылось — напишите напрямую: tochka.spora@yandex.ru</a></p>
         </form>
       </div>
     </section>
@@ -153,10 +160,10 @@
   <footer class="site-footer">
     <div class="container footer-main">
       <a class="brand brand-footer" href="#top"><span class="brand-mark"><span></span><i></i></span><span class="brand-name">точка<span>спора</span><small>ОТ ПРОБЛЕМЫ К РЕШЕНИЮ</small></span></a>
-      <p>Юридическая помощь<br>в разрешении споров.</p>
+      <p>Юридическая помощь<br>в разрешении споров.<br><a href="mailto:tochka.spora@yandex.ru">tochka.spora@yandex.ru</a></p>
       <div class="footer-links"><a href="#services">Услуги</a><a href="#process">Как работаем</a><a href="privacy.html">Политика обработки данных</a><a href="consent.html">Согласие на обработку данных</a><a href="cookies.html">Политика cookies</a></div>
     </div>
-    <div class="container footer-bottom"><span>© 2026 Точка спора</span><span>Информация на сайте не является публичной офертой.</span></div>
+    <div class="container footer-bottom"><span>© 2026–2027 Точка спора</span><span>Информация на сайте не является публичной офертой.</span></div>
   </footer>
   <script src="script.js"></script>
 </body>
