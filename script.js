@@ -61,6 +61,7 @@ form?.addEventListener("submit", (event) => {
   hint.textContent = "Письмо подготовлено. Проверьте адрес получателя, текст обращения и отдельный блок согласия, затем отправьте письмо из почтового приложения.";
   hint.classList.remove("form-warning");
   window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  form.reset();
 });
 
 // Кнопка «Наверх».
