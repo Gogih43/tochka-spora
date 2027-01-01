@@ -85,3 +85,15 @@
 .form-email-link a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
 .form-email-link a:focus-visible,.footer-main a:focus-visible,.main-nav a:focus-visible{outline:2px solid #8fc4ee;outline-offset:3px}
 @media(max-width:650px){.form-email-link{font-size:12px}}
+
+
+/* Прайс услуг: оформление в существующей фирменной стилистике */
+.price-list{margin:22px 0 16px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.price-item{display:flex;justify-content:space-between;align-items:flex-start;gap:22px;padding:17px 20px;border-bottom:1px solid #edf1f5}
+.price-item:last-child{border-bottom:0}
+.price-item strong,.price-item small{display:block}
+.price-item strong{font-size:14px;line-height:1.5;color:var(--ink)}
+.price-item small{font-size:12px;line-height:1.65;color:var(--muted);margin-top:4px}
+.price-item>b{flex:0 0 auto;color:var(--blue);font-size:15px;white-space:nowrap;padding-top:1px}
+.price-note{font-size:12px;line-height:1.8;color:var(--muted);padding:15px 18px;background:var(--paper);border-left:3px solid #8bb9df;border-radius:0 7px 7px 0}
+@media(max-width:600px){.price-item{padding:15px 14px;gap:12px}.price-item strong{font-size:13px}.price-item small{font-size:11px}.price-item>b{font-size:13px}}
